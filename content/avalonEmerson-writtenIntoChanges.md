@@ -7,7 +7,7 @@ kategorie: Hörempfehlung
 ---
 
 <div class="artikel">
-<img src="../img/AvalonEmerson_WIC.jpg" alt="Coverartwork des Albums For The First Time, Again von Tyler Ballgame">
+<img src="img/Albumcover/AvalonEmerson_WIC.jpg" alt="Coverartwork des Albums For The First Time, Again von Tyler Ballgame">
 <h2 class="artist">Avalon Emerson & The Charm</h2> 
 <h2 class="title">Written Into Changes</h2>
 <h3 class="headline">Sie kann auch anders</h3>

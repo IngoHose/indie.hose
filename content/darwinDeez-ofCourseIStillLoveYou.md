@@ -7,7 +7,7 @@ kategorie: Hörempfehlung
 ---
 
 <div class="artikel">
-    <img src="../img/DarwinDeez.png" alt="Coverartwork des Albums Of Course I Still Love You von Darwin Deez">
+    <img src="img/Albumcover/DarwinDeez.png" alt="Coverartwork des Albums Of Course I Still Love You von Darwin Deez">
         <h2 class="artist">Darwin Deez</h2> 
         <h2 class="title">Diskographie</h2>
         <h3 class="headline">Eine ungewöhnliche Empfehlung für einen ungewöhnlichen Künstler</h3>

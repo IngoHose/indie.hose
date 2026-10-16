@@ -7,7 +7,7 @@ kategorie: Hörempfehlung
 ---
 
 <div class="artikel">
-<img src="../img/Coverartwork Honeymoan - SLYMI.jpg" alt="Coverartwork des Albums Sorry Like You Mean It von der Band Honeymoan">
+<img src="img/Albumcover/Coverartwork Honeymoan - SLYMI.jpg" alt="Coverartwork des Albums Sorry Like You Mean It von der Band Honeymoan">
 <h2 class="artist">Honeymoan</h2> 
 <h2 class="title">Sorry Like You Mean It</h2>
 <h3 class="headline">Mit viel Anlauf zum perfekten Debütalbum</h3>

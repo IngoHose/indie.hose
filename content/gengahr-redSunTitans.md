@@ -7,7 +7,7 @@ kategorie: Hörempfehlung
 ---
 
 <div class="artikel">
-    <img src="../img/Coverartwork_Gengahr_RedSunTitans.jpg" alt="Coverartwork des Albums Red Sun Titans von Gengahr">
+    <img src="img/Albumcover/Coverartwork_Gengahr_RedSunTitans.jpg" alt="Coverartwork des Albums Red Sun Titans von Gengahr">
         <h2 class="artist">Gengahr</h2> 
         <h2 class="title">Red Sun Titans</h2>
         <h3 class="headline">Wenn Geister zum Träumen einladen</h3>

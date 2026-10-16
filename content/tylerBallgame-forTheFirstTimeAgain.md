@@ -7,7 +7,7 @@ kategorie: Hörempfehlung
 ---
 
 <div class="artikel">
-<img src="../img/TylerBallgame_FTFTA.jpg" alt="Coverartwork des Albums For The First Time, Again von Tyler Ballgame">
+<img src="img/Albumcover/TylerBallgame_FTFTA.jpg" alt="Coverartwork des Albums For The First Time, Again von Tyler Ballgame">
 <h2 class="artist">Tyler Ballgame</h2> 
 <h2 class="title">For The First Time, Again</h2>
 <h3 class="headline">Ach, wenn doch jetzt schon Sommer wäre</h3>

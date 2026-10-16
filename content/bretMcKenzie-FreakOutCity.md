@@ -7,7 +7,7 @@ kategorie: Hörempfehlung
 ---
 
 <div class="artikel">
-    <img src="../img/Bret McKenzie - Songs Without Jokes.jpg" alt="Coverartwork des Albums Songs Without Jokes von Bret McKenzie">
+    <img src="img/Albumcover/Bret McKenzie - Songs Without Jokes.jpg" alt="Coverartwork des Albums Songs Without Jokes von Bret McKenzie">
         <h2 class="artist">Bret McKenzie</h2> 
         <h2 class="title">Songs Without Jokes</h2>
         <h3 class="headline">Zwischen Ernsthaftigkeit und Klamauk</h3>

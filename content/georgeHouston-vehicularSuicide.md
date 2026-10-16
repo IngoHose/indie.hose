@@ -7,7 +7,7 @@ kategorie: Hörempfehlung
 ---
 
 <div class="artikel">
-<img src="../img/GeorgeHouston_VehicularSuicide.png" alt="Coverartwork des Albums Vehicular Suicide von George Houston">
+<img src="img/Albumcover/GeorgeHouston_VehicularSuicide.png" alt="Coverartwork des Albums Vehicular Suicide von George Houston">
         <h2 class="artist">George Houston</h2> 
         <h2 class="title">Vehicular Suicide</h2>
         <h3 class="headline">Eine energetisch-enigmatische alte Seele im Konflikt mit der Liebe und der Grenze zwischen Anbetung und Aufopferung</h3>

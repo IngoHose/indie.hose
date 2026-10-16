@@ -7,7 +7,7 @@ kategorie: Hörempfehlung
 ---
 
 <div class="artikel">
-<img src="../img/Blossoms_Gary_Coverartwork.png" alt="Coverartwork des Albums Gary von der Band Blossoms">
+<img src="img/Albumcover/Blossoms_Gary_Coverartwork.png" alt="Coverartwork des Albums Gary von der Band Blossoms">
 <h2 class="artist">Blossoms</h2> 
 <h2 class="title">Gary</h2>
 <h3 class="headline">30 Minuten feinste Indie-Disco mit viel four-on-the-floor, Ohrwurmpotential und charmanten Texten</h3>

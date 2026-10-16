@@ -7,7 +7,7 @@ kategorie: Hörempfehlung
 ---
 
 <div class="artikel">
-<img src="../img/Coverartwork Franc Moody - Dream In Colour.jpg" alt="Coverartwork des Albums Dream In Colour von Franc Moody">
+<img src="img/Albumcover/Coverartwork Franc Moody - Dream In Colour.jpg" alt="Coverartwork des Albums Dream In Colour von Franc Moody">
 <h2 class="artist">Franc Moody</h2> 
 <h2 class="title">Dream In Colour</h2>
 <h3 class="headline">Wie klingt "modernfunk-neodisco-soulpophouse"?</h3>

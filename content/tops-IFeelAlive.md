@@ -7,7 +7,7 @@ kategorie: Hörempfehlung
 ---
 
 <div class="artikel">
-<img src="../img/TOPS_IFeelAlive.jpg" alt="Coverartwork des Albums I Feel Alive von TOPS">
+<img src="img/Albumcover/TOPS_IFeelAlive.jpg" alt="Coverartwork des Albums I Feel Alive von TOPS">
 <h2 class="artist">TOPS</h2> 
 <h2 class="title">I Feel Alive</h2>
 <h3 class="headline">Aller Guten Dinge sind vier</h3>
