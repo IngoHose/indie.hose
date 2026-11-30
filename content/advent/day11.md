@@ -1,24 +1,23 @@
 ---
 day: 11
-date: 11.12.2025
-artist: Getdown Services
-title: Eat Quiche, Sleep, Repeat
-cover: covers/advent11.jpg
-youtube: "https://www.youtube.com/watch?v=yTwEJMfycQs"
+date: 11.12.2026
+artist: Philipp Ullrich
+title: Wounded Love
+cover: img/covers/Advent 2026/11.jpg
+youtube: "https://www.youtube.com/watch?v=469v4aJZrY8"
 ---
 <div class="lyrics-container">
   <div class="lyrics-content">
-    <p class="lyrics-line">Oh, stream it on your laptop</p>
-    <p class="lyrics-line">and cast it to the big screen</p>
-    <p class="lyrics-line">That's the dream</p>
-    <p class="lyrics-line">If you wanna watch Shrek</p>
-    <p class="lyrics-line">you've gotta watch pornography</p>
+    <p class="lyrics-line">I lay down</p>
+    <p class="lyrics-line">I stay down</p>
+    <p class="lyrics-line">All my bad memories they weigh me down</p>
+    <p class="lyrics-line">Like a summer evening</p>
   </div>
-  <div class="lyrics-author">- Getdown Services - Eat Quiche, Sleep, Repeat</div>
+  <div class="lyrics-author">- Philipp Ullrich - Wounded Love</div>
 </div>
 <div class="youtube-placeholder">
-  <a href="https://www.youtube.com/watch?v=yTwEJMfycQs" target="_blank" rel="noopener noreferrer" class="youtube-link">
-    <img src="https://img.youtube.com/vi/yTwEJMfycQs/maxresdefault.jpg" alt="Video Placeholder" class="youtube-thumbnail">
+  <a href="https://www.youtube.com/watch?v=469v4aJZrY8" target="_blank" rel="noopener noreferrer" class="youtube-link">
+    <img src="https://img.youtube.com/vi/469v4aJZrY8/maxresdefault.jpg" alt="Video Placeholder" class="youtube-thumbnail">
     <div class="play-button">▶</div>
   </a>
 </div>

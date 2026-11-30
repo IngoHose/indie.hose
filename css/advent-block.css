@@ -291,3 +291,88 @@
   animation: doorOpen 0.8s ease-in-out;
 }
 
+/* ============================================
+   TODAY'S DOOR - sealed until opened
+   ============================================ */
+
+/* Festive red door with gold trim */
+.door.sealed {
+  background: linear-gradient(135deg, #a33333 0%, #6e1f1f 100%);
+  border: 2px solid #d4af37;
+  cursor: pointer;
+  animation: todayGlow 2s ease-in-out infinite;
+}
+
+/* Door knob */
+.door.sealed::after {
+  content: '';
+  position: absolute;
+  right: 18%;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #d4af37;
+  box-shadow: 0 0 4px rgba(212, 175, 55, 0.8);
+}
+
+@keyframes todayGlow {
+  0%, 100% {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2), 0 0 10px rgba(212, 175, 55, 0.4);
+  }
+  50% {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2), 0 0 24px rgba(212, 175, 55, 0.85);
+  }
+}
+
+/* Number flips away while the door opens */
+@keyframes doorNumberFlip {
+  0% {
+    opacity: 1;
+    transform: perspective(400px) rotateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: perspective(400px) rotateY(-90deg);
+  }
+}
+
+.door.opening .door-number {
+  animation: doorNumberFlip 0.6s ease-in forwards;
+}
+
+/* Sparkle burst on open */
+.sparkle {
+  position: absolute;
+  color: #ffd700;
+  font-size: 1rem;
+  z-index: 4;
+  pointer-events: none;
+  animation: sparkleFly 0.9s ease-out forwards;
+  text-shadow: 0 0 6px rgba(255, 215, 0, 0.9);
+}
+
+@keyframes sparkleFly {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) scale(0.5);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--dx, 0px), -34px) scale(1.2);
+  }
+}
+
+/* Respect reduced-motion preference: skip animations */
+@media (prefers-reduced-motion: reduce) {
+  .door.sealed {
+    animation: none;
+  }
+  .door.opening .door-number {
+    animation-duration: 0.01s;
+  }
+  .sparkle {
+    display: none;
+  }
+}
+

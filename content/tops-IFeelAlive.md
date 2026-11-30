@@ -8,9 +8,11 @@ kategorie: Hörempfehlung
 
 <div class="artikel">
 <img src="img/Albumcover/TOPS_IFeelAlive.jpg" alt="Coverartwork des Albums I Feel Alive von TOPS">
+<div class="meta-artikel">
 <h2 class="artist">TOPS</h2> 
 <h2 class="title">I Feel Alive</h2>
 <h3 class="headline">Aller Guten Dinge sind vier</h3>
+</div>
 
 <p class="intro-text">Ja, es stimmt. <strong>Indie.hose</strong> hat ein Herz für <strong>TOPS</strong>. 
 Sie laufen bei uns im Radio, waren im letztjährigen Adventskalender vertreten und das 2025 erschiene Album <em>bury the key</em> schaffte es in unsere <a href="https://www.radio-indie-hose.de/article.html?file=content%2Feoy2025.md" target="_blank">Jahresendliste</a>. 

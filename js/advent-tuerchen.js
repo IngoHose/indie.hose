@@ -135,7 +135,7 @@ function updateMetaTags(metadata) {
     ogImage.setAttribute('property', 'og:image');
     document.head.appendChild(ogImage);
   }
-  ogImage.setAttribute('content', `https://www.radio-indie-hose.de/${metadata.cover}`);
+  ogImage.setAttribute('content', `https://www.radio-indie-hose.de/${encodeURI(metadata.cover)}`);
 }
 
 // Show Error

@@ -563,7 +563,7 @@ main { flex: 1; }
 }
 
 .artist   { font-family: 'Gill Sans', sans-serif; font-weight: bold; margin-bottom: px; }
-.title    { font-style: italic; margin-bottom: 12px; font-family: 'Courier New', monospace; }
+.title    { font-style: italic; font-family: 'Courier New', monospace; }
 .headline { margin-bottom: 8px; }
 .month    { margin-block: 12px 6px; }
 
@@ -765,14 +765,13 @@ img {
   font-family: 'Courier New', monospace;
   font-size: 0.6rem;
   text-align: start;
-  margin-inline: 5%;
   margin-block-end: 2rem;
-  padding: 1rem 1.5rem;
-  margin: 1.5rem 0;
+  padding: 1rem 1rem;
+  margin: 1rem 0;
   line-height: 1.6;
 
-  @media (width > 800px) { font-size: 0.7rem; }
-  @media (width > 1200px) { font-size: 0.9rem; }
+  @media (width > 800px) { font-size: 0.8rem; }
+  @media (width > 1200px) { font-size: 1rem; line-height: 2; }
 }
 
 .lyrics em     { color: #666; font-style: italic; }
@@ -785,7 +784,7 @@ img {
   margin-bottom: 0;
   line-height: 1rem;
 
-  @media (width >= 800px) { line-height: 1.2rem; text-indent: 10%; }
+  @media (width >= 800px) { line-height: 1.2rem; text-indent: 2%; }
 }
 
 .video {
@@ -867,6 +866,7 @@ footer ul {
   margin: 0 auto;
 
   @media (width > 1200px) {
+    display: none;
     order: 3;
     padding-inline: 0;
     padding-block-start: 0;
@@ -1440,4 +1440,11 @@ footer ul {
   font-size: 13px;
   font-weight: 600;
   color: #d46bfd;
+}
+
+.meta-artikel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
 }
