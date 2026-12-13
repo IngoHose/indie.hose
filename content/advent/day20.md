@@ -1,22 +1,23 @@
 ---
 day: 20
 date: 20.12.2026
-artist: Chloe Slater
-title: Ugly
+artist: The Big Moon
+title: You Remind Me That I'm Dying...
 cover: img/covers/Advent 2026/20.jpg
-youtube: "https://www.youtube.com/watch?v=hFGFvhLrdh4"
+youtube: "https://www.youtube.com/watch?v=Om2xlSywSis"
 ---
 <div class="lyrics-container">
   <div class="lyrics-content">
-    <p class="lyrics-line">You feel ugly</p>
-    <p class="lyrics-line">'Cause you were brought up in an industry</p>
-    <p class="lyrics-line">That made its trends from your insecurity</p>
+    <p class="lyrics-line">And I mean that in the best way</p>
+    <p class="lyrics-line">At the very same time</p>
+    <p class="lyrics-line">You remind me that I'm dying</p>
+    <p class="lyrics-line">And that it's good to be alive</p>
   </div>
-  <div class="lyrics-author">- Chloe Slater - Ugly</div>
+  <div class="lyrics-author">- The Big Moon - You Remind Me That I'm Dying...</div>
 </div>
 <div class="youtube-placeholder">
-  <a href="https://www.youtube.com/watch?v=hFGFvhLrdh4" target="_blank" rel="noopener noreferrer" class="youtube-link">
-    <img src="https://img.youtube.com/vi/hFGFvhLrdh4/maxresdefault.jpg" alt="Video Placeholder" class="youtube-thumbnail">
+  <a href="https://www.youtube.com/watch?v=Om2xlSywSis" target="_blank" rel="noopener noreferrer" class="youtube-link">
+    <img src="https://img.youtube.com/vi/Om2xlSywSis/maxresdefault.jpg" alt="Video Placeholder" class="youtube-thumbnail">
     <div class="play-button">▶</div>
   </a>
 </div>
